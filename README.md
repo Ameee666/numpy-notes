@@ -1,0 +1,2 @@
+# numpy-notes
+just notes
