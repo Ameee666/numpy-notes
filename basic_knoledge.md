@@ -3,7 +3,9 @@
 ### definition
 a structure for storing and retrieving data
 ### strictions
-1.all elements of an arrray must be the of the same data type\n2.once created, the size of the array cannot be changed\n3.shape must be "rectangular", not"jagged"
+1.all elements of an arrray must be the of the same data type
+2.once created, the size of the array cannot be changed
+3.shape must be "rectangular", not"jagged"
 ## array fundmentals
 ### index: ndarray's index begin with 0
 ### ndarray is mutable
